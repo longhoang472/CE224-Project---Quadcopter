@@ -28,6 +28,13 @@ void PWM_HandleType::Set_Duty(TIM_HandleTypeDef *htim){
 	__HAL_TIM_SET_COMPARE(htim, TIM_CHANNEL_4, motor4);
 }
 
+void PWM_HandleType::Input_Duty(uint16_t m1, uint16_t m2, uint16_t m3, uint16_t m4){
+	motor1 = m1;
+	motor2 = m2;
+	motor3 = m3;
+	motor4 = m4;
+}
+
 void PWM_HandleType::Calculate_Duty(){
 
 }

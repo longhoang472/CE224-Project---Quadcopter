@@ -118,7 +118,14 @@ int main(void)
   while (1)
   {
     /* USER CODE END WHILE */
-
+	  IMU.Accel_Read(&hi2c1);
+	  IMU.Gyro_Read(&hi2c1);
+	  IMU.Compute_Angle();
+	  switch(RxData){
+	  case 'F': PWM.Input_Duty(3599,3599,3599,3599); break;
+	  default: PWM.Input_Duty(0,0,0,0);
+	  }
+	  PWM.Set_Duty(&htim1);
     /* USER CODE BEGIN 3 */
   }
   /* USER CODE END 3 */
