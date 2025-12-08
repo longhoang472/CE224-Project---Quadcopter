@@ -1,0 +1,9 @@
+C:\ST\STM32CubeIDE_1.14.1\STM32CubeIDE\plugins\com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.12.3.rel1.win32_1.1.0.202410251130\tools\bin/../lib/gcc/arm-none-eabi/12.3.1/../../../../arm-none-eabi/include/c++/12.3.1/cmath:144:3:constexpr float std::atan2(float, float)	1
+C:\ST\STM32CubeIDE_1.14.1\STM32CubeIDE\plugins\com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.12.3.rel1.win32_1.1.0.202410251130\tools\bin/../lib/gcc/arm-none-eabi/12.3.1/../../../../arm-none-eabi/include/c++/12.3.1/cmath:463:3:constexpr float std::sqrt(float)	1
+../Core/Src/IMUHandleType.cpp:10:1:IMU_HandleType::IMU_HandleType()	1
+../Core/Src/IMUHandleType.cpp:22:6:void IMU_HandleType::Init(I2C_HandleTypeDef*)	2
+../Core/Src/IMUHandleType.cpp:39:6:void IMU_HandleType::Accel_Read(I2C_HandleTypeDef*)	1
+../Core/Src/IMUHandleType.cpp:50:6:void IMU_HandleType::Gyro_Read(I2C_HandleTypeDef*)	1
+../Core/Src/IMUHandleType.cpp:61:6:void IMU_HandleType::Compute_Angle()	1
+../Core/Src/IMUHandleType.cpp:82:7:float IMU_HandleType::Get_x_angle()	1
+../Core/Src/IMUHandleType.cpp:86:7:float IMU_HandleType::Get_y_angle()	1
